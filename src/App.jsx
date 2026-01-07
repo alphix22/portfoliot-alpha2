@@ -4,7 +4,7 @@ import { Linkedin, Github, Cpu, Database, BarChart3, Brain } from "lucide-react"
 import softSkills from "./data/softSkills";
 
 const HERO_SRC = "/images/alpha-photo.png";
-const FALLBACK_SRC = "/images/fallback-profile.png";
+
 
 export default function App() {
   const bio = {
