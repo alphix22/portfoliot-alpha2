@@ -1,0 +1,1 @@
+Pour lancer le projet ouvrir le terminal Vscode : taper npm install pour instller les dependance puis faire npm run dev pour lancer le projet un url devrais s'afficher cliquer dessu pour etre rediriger sur le projet;
