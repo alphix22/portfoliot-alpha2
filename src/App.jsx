@@ -19,7 +19,7 @@ export default function App() {
 
   const formations = [
     "2024 — Bachelor Informatique, ECE Paris 15",
-    "2022 — Baccalauréat Professionnel Systèmes Numériques, Lycée Claude Chappe (Nanterre)",
+    "2022 — Baccalauréat Systèmes Numériques, Lycée Claude Chappe (Nanterre)",
     "2019 — Diplôme National du Brevet, Collège Les Toupets (Vauréal)",
   ];
 
@@ -151,6 +151,11 @@ export default function App() {
       title: "Ultimate conduite",
       image: "/images/Ultimate.png",
       url: "https://ultimateconduite.fr",
+    },
+    {
+      title: "MTT Nettoyage",
+      image: "/images/MttNettoyage.jpeg",
+      url: "https://www.mttnetoyage.fr/",
     },
   ];
 
