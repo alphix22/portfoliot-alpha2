@@ -86,6 +86,18 @@ export default function App() {
 
   const experiences = [
     {
+      year: " 2026",
+      title: "Data Analyst — Astemo France",
+      details: [
+        "Conception de tableaux de bord interactifs et d’indicateurs de performance (KPI) sous Power BI",
+        "Collecte, nettoyage, transformation et modélisation des données (ETL) avec Power Query et DAX",
+        "Analyse des données pour identifier tendances, anomalies et axes d’amélioration",
+        "Automatisation du traitement et de la consolidation des données avec Python et PowerShell",
+        "Participation à des projets de supervision industrielle et de suivi de la performance opérationnelle",
+        "Collaboration avec les équipes métiers pour concevoir des solutions d’aide à la décision",
+      ],
+    },
+    {
       year: "2022–2024",
       title: "Alternance — SDIS 78",
       details: [
